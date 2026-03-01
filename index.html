@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Mobile Accessories | Premium Gear</title>
+    <meta name="description" content="Discover premium mobile accessories, cool cases, fast chargers, and high-quality earbuds at Hassan Mobile Accessories.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background glowing orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="gradient-text">HASSAN</span> Accessories
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#featured">Featured</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle" id="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="container hero-container">
+                <div class="hero-content reveal-left">
+                    <div class="badge">New Arrival 2026</div>
+                    <h1 class="hero-title">Elevate Your <br><span class="gradient-text type-effect">Mobile Experience</span></h1>
+                    <p class="hero-subtitle">Discover our premium collection of ultra-durable cases, hyper-fast chargers, and studio-quality sound gear designed for modern lifestyles.</p>
+                    <div class="hero-buttons">
+                        <a href="#featured" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#categories" class="btn btn-secondary">Explore Categories</a>
+                    </div>
+                    
+                    <div class="trust-indicators">
+                        <div class="indicator">
+                            <i class="fa-solid fa-truck-fast"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="indicator">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>1 Year Warranty</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper reveal-right">
+                    <div class="glass-card hero-glass-card">
+                        <div class="floating-element el-1"><i class="fa-solid fa-bolt"></i> Fast Charge</div>
+                        <div class="floating-element el-2"><i class="fa-solid fa-headphones-simple"></i> Hi-Res Audio</div>
+                        <div class="hero-image-placeholder">
+                            <i class="fa-solid fa-mobile-screen-button main-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories section-padding relative-z">
+            <div class="container">
+                <div class="section-header reveal-bottom">
+                    <h2 class="section-title">Shop by <span class="gradient-text">Category</span></h2>
+                    <p class="section-desc">Find exactly what your device needs from our carefully curated collections.</p>
+                </div>
+                
+                <div class="category-grid">
+                    <!-- Category 1 -->
+                    <a href="#" class="category-card reveal-bottom" style="transition-delay: 100ms;">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                        </div>
+                        <h3>Premium Cases</h3>
+                        <p>Military-grade protection meets sleek design</p>
+                        <span class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                    
+                    <!-- Category 2 -->
+                    <a href="#" class="category-card reveal-bottom" style="transition-delay: 200ms;">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-plug-circle-bolt"></i>
+                        </div>
+                        <h3>Power Adapters</h3>
+                        <p>GaN tech hyper-fast charging solutions</p>
+                        <span class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                    
+                    <!-- Category 3 -->
+                    <a href="#" class="category-card reveal-bottom" style="transition-delay: 300ms;">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-ear-listen"></i>
+                        </div>
+                        <h3>Audio Gear</h3>
+                        <p>True wireless earbuds & headsets</p>
+                        <span class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="featured" class="featured section-padding relative-z">
+            <div class="container">
+                <div class="section-header reveal-bottom">
+                    <h2 class="section-title">Trending <span class="gradient-text">Now</span></h2>
+                    <p class="section-desc">Our most loved accessories this week.</p>
+                </div>
+                
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card glass-card reveal-bottom" style="transition-delay: 100ms;">
+                        <div class="product-badge">Top Rated</div>
+                        <div class="product-img-box">
+                            <i class="fa-solid fa-headphones product-placeholder-icon"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(128)</span>
+                            </div>
+                            <h3 class="product-title">Sonic Pro TWS Earbuds</h3>
+                            <div class="product-bottom">
+                                <span class="price">$59.99</span>
+                                <button class="add-to-cart-btn" aria-label="Add to cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card glass-card reveal-bottom" style="transition-delay: 200ms;">
+                        <div class="product-badge sale">Sale</div>
+                        <div class="product-img-box">
+                            <i class="fa-solid fa-battery-full product-placeholder-icon"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(84)</span>
+                            </div>
+                            <h3 class="product-title">MagSafe 10000mAh PowerBank</h3>
+                            <div class="product-bottom">
+                                <div class="price-group">
+                                    <span class="price">$45.00</span>
+                                    <span class="old-price">$60.00</span>
+                                </div>
+                                <button class="add-to-cart-btn" aria-label="Add to cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-card glass-card reveal-bottom" style="transition-delay: 300ms;">
+                        <div class="product-img-box">
+                            <i class="fa-solid fa-mobile-button product-placeholder-icon"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                                <span>(42)</span>
+                            </div>
+                            <h3 class="product-title">Carbon Fiber Armor Case</h3>
+                            <div class="product-bottom">
+                                <span class="price">$24.99</span>
+                                <button class="add-to-cart-btn" aria-label="Add to cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 4 -->
+                    <div class="product-card glass-card reveal-bottom" style="transition-delay: 400ms;">
+                        <div class="product-img-box">
+                            <i class="fa-solid fa-cable-car product-placeholder-icon" style="transform: rotate(-45deg);"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(215)</span>
+                            </div>
+                            <h3 class="product-title">Liquid Silicone Cable 100W</h3>
+                            <div class="product-bottom">
+                                <span class="price">$15.50</span>
+                                <button class="add-to-cart-btn" aria-label="Add to cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="view-all-container reveal-bottom" style="transition-delay: 500ms;">
+                    <a href="#" class="btn btn-secondary btn-outline">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Section -->
+        <section class="banner-section relative-z section-padding">
+            <div class="container">
+                <div class="glass-banner reveal-scale">
+                    <div class="banner-content">
+                        <h2>Join the Hassan VIP Club</h2>
+                        <p>Subscribe to our newsletter and get 15% off your first order plus early access to new drops.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer relative-z">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="gradient-text">HASSAN</span> Accessories
+                    </a>
+                    <p>Elevating your mobile lifestyle with premium quality accessories, crafted for durability and performance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#featured">New Arrivals</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Tech Avenue, PK</li>
+                        <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fa-solid fa-envelope"></i> support@hassanaccessories.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hassan Mobile Accessories. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
